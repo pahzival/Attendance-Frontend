@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Attendance System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>📋 Student Attendance System</h1>
+
+  <!-- Add Student -->
+  <div class="card">
+    <h2>Add Student</h2>
+    <input type="text" id="studentName" placeholder="Enter name">
+    <button onclick="addStudent()">Add</button>
+  </div>
+
+  <!-- Students List -->
+  <div class="card">
+    <h2>Students</h2>
+    <ul id="studentList"></ul>
+  </div>
+
+  <!-- Attendance -->
+  <div class="card">
+    <h2>Mark Attendance</h2>
+    <select id="attendanceStudent"></select>
+    <select id="status">
+      <option value="present">Present</option>
+      <option value="absent">Absent</option>
+    </select>
+    <button onclick="markAttendance()">Submit</button>
+  </div>
+
+  <!-- Summary -->
+  <div class="card">
+    <h2>Attendance Summary</h2>
+    <select id="summaryStudent"></select>
+    <button onclick="getSummary()">View</button>
+
+    <div id="summaryResult"></div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
